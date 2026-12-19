@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="auth-screen">
+  <div class="auth-content">
+    <div class="auth-header">
+      <a href="/signin" class="auth-logo">
+        <span class="brand">TAARAA<span class="brand-os"> STAKEHOLDERS</span><sup>™</sup></span>
+      </a>
+      <div data-mount-all-screens></div>
+    </div>
+    <p class="auth-tagline">Execute. Verify. Settle.</p>
+    <div class="auth-card auth-card-wide" id="stakeholder-register-mount"></div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/stakeholder-auth.js?v=20261217e"></script>
+{% endblock %}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ page_title or 'TAARAA Stakeholders' }}</title>
+  <meta name="description" content="Execute. Verify. Settle." />
+  <script>
+    if (!('onpagereveal' in window) && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      document.documentElement.classList.add('taaraa-page-fx');
+    }
+  </script>
+  <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="/static/css/styles.css?v=20261218b" />
+  <script src="/static/js/lucide.min.js?v=1.88.0"></script>
+</head>
+<body>
+  {% block body %}{% endblock %}
+  <div id="taaraa-modal-root"></div>
+  <script src="/static/js/icons.js?v=20261218e"></script>
+  <script src="/static/js/store.js?v=20261218e"></script>
+  <script src="/static/js/stakeholder-ui.js?v=20261218e"></script>
+  <script src="/static/js/motion.js?v=20261218e" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

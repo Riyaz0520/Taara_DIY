@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block body %}
+<header class="topbar">
+  <a href="/roles" aria-label="Stakeholder Roles">
+    <span class="brand">TAARAA<span class="brand-os"> STAKEHOLDERS</span><sup>™</sup></span>
+  </a>
+  <div class="topbar-right">
+    <div data-mount-all-screens></div>
+    <button type="button" class="btn-outline btn-sm" data-roles-signout>
+      <i data-lucide="log-out" style="width:14px;height:14px"></i> Sign Out
+    </button>
+  </div>
+</header>
+<main class="page-wrap home-page">
+  <div class="breadcrumbs"><a href="/roles">Home</a><span>/</span><span>Stakeholder Portals</span></div>
+  <div class="page-heading">
+    <span class="heading-line"></span>
+    <div class="page-heading-row">
+      <span class="page-heading-badge theme-amber"><i data-lucide="users" style="width:22px;height:22px"></i></span>
+      <h1>Stakeholder Portals</h1>
+    </div>
+  </div>
+  <div class="feature-grid two">
+    <a href="/portal/printer" class="feature-card">
+      <div class="feature-icon theme-sky"><i data-lucide="printer" style="width:26px;height:26px"></i></div>
+      <div><h3>Printer</h3><p>Manage print orders and upload poster completion proofs</p></div>
+      <span class="feature-arrow"><i data-lucide="arrow-right" style="width:18px;height:18px"></i></span>
+    </a>
+    <a href="/portal/fabricator" class="feature-card">
+      <div class="feature-icon theme-amber"><i data-lucide="factory" style="width:26px;height:26px"></i></div>
+      <div><h3>Fabricator</h3><p>Prepare structures, track orders and submit dispatch photos</p></div>
+      <span class="feature-arrow"><i data-lucide="arrow-right" style="width:18px;height:18px"></i></span>
+    </a>
+    <a href="/portal/logistics" class="feature-card">
+      <div class="feature-icon theme-purple"><i data-lucide="truck" style="width:26px;height:26px"></i></div>
+      <div><h3>Logistic</h3><p>Coordinate pickups and verify site delivery custody</p></div>
+      <span class="feature-arrow"><i data-lucide="arrow-right" style="width:18px;height:18px"></i></span>
+    </a>
+    <a href="/portal/installer" class="feature-card">
+      <div class="feature-icon theme-orange"><i data-lucide="hard-hat" style="width:26px;height:26px"></i></div>
+      <div><h3>Installer</h3><p>Receive site materials and submit mounted installation proofs</p></div>
+      <span class="feature-arrow"><i data-lucide="arrow-right" style="width:18px;height:18px"></i></span>
+    </a>
+  </div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/stakeholder-auth.js?v=20261217e"></script>
+{% endblock %}
